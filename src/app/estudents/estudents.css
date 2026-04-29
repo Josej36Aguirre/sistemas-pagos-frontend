@@ -1,0 +1,12 @@
+.table th{
+  border: solid 1px black;
+  padding: 10PX;
+  background-color: lightgray;
+}
+.table td{
+  border: solid 1PX black;
+  padding: 10PX;
+}
+.estudiante-card{
+  display: inline-block;
+}
